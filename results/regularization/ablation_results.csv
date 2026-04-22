@@ -1,0 +1,7 @@
+condition,corruption,weight_decay,augmentation,train_acc,test_acc,train_loss
+True + WD + Aug,0.0,0.001,True,91.442,88.13,0.25608231011390686
+True + WD,0.0,0.001,False,100.0,81.72,0.007637579318881035
+True + Aug,0.0,0.0,True,95.194,88.02,0.1440757495689392
+True (no reg),0.0,0.0,False,100.0,82.32,0.0009164380379393696
+Random (no reg),1.0,0.0,False,100.0,9.64,0.006376071961969137
+Random + WD,1.0,0.001,False,100.0,10.29,0.012803588104546071
